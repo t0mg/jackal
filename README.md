@@ -35,7 +35,7 @@ Additional features include :
 
 - Teensy 4.0 microcontroller
   - Teensy Audio board with SGTL5000 audio codec & SD card reader
-  - ILI9341 3.2" IPS display (SPI interface)
+  - ILI9431 3.2" IPS display (SPI interface)
   - Acts as I2C Controller for other peripherals
   - See [main-board](./main-board/README.md) for more details
 
